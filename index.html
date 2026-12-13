@@ -31,6 +31,32 @@ header{position:sticky;top:0;background:var(--navy);color:#fff;z-index:3;border-
 @keyframes grid-drift{from{background-position:-32px -32px}to{background-position:0 0}}
 }
 .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}.stats .counter{color:inherit;font-variant-numeric:tabular-nums;font-size:inherit}
+
+@media(max-width:760px){
+  .nav{justify-content:center;padding-block:14px;gap:8px}
+  nav{justify-content:center;width:100%;column-gap:4px;row-gap:0}
+  nav a{display:flex;align-items:center;justify-content:center;min-height:44px;padding-inline:8px;font-size:.84rem}
+  .hero-grid{justify-items:center;text-align:center;gap:26px;padding-block:38px}
+  .hero-grid>div{width:100%;min-width:0}
+  .hero h1{font-size:clamp(2.8rem,10.5vw,4.5rem);margin-block:12px 16px}
+  .hero .intro{margin-inline:auto;font-size:1rem}
+  .hero .actions{justify-content:center;margin-top:22px}
+  .hero .button{min-height:44px;display:inline-flex;align-items:center;justify-content:center}
+  .blueprint{width:min(100%,320px);margin:16px auto 0}
+  .photo{justify-self:center;width:clamp(170px,58vw,245px)}
+  .stats{margin-top:18px}
+  .stats div{padding:12px 8px;text-align:center}
+  .stats span{display:block;line-height:1.35}
+  .stats .visually-hidden{position:absolute}
+  section.content{padding-top:38px}
+  h2{margin-bottom:16px}
+  .split{gap:0}
+  .contact{margin-top:42px}
+}
+@media(max-width:360px){
+  nav a{font-size:.8rem;padding-inline:6px}
+  .stats strong{font-size:1rem}
+}
 </style>
 </head>
 <body>
