@@ -1,0 +1,3 @@
+[build]
+  command = "mkdir -p dist && cp index.html dist/index.html && base64 -d social-preview.jpg.base64 > dist/social-preview.jpg"
+  publish = "dist"
